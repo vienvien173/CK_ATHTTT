@@ -1,0 +1,4 @@
+light_stateless  dong= 106707 vector_duy_nhat= 29309 vector_xuat_hien_o_ca_2_lop=   36 tran_ly_thuyet=75.65%
+light_stateful   dong=  28237 vector_duy_nhat= 12149 vector_xuat_hien_o_ca_2_lop=   97 tran_ly_thuyet=82.75%
+heavy_stateless  dong= 629175 vector_duy_nhat= 99618 vector_xuat_hien_o_ca_2_lop=   76 tran_ly_thuyet=75.65%
+heavy_stateful   dong= 180070 vector_duy_nhat= 75743 vector_xuat_hien_o_ca_2_lop=  183 tran_ly_thuyet=82.49%
